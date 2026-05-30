@@ -122,7 +122,7 @@ SIMPLE_JWT = {
 
 CORS_ALLOWED_ORIGINS = config(
     'CORS_ALLOWED_ORIGINS',
-    default='http://localhost:3000'
+    default='http://localhost:3000,https://medicare-app-beta.vercel.app'
 ).split(',')
 CORS_ALLOW_CREDENTIALS = True
 
